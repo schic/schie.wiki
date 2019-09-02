@@ -1,1 +1,1 @@
-Welcome to the schie wiki!
+欢迎来到 我们的 维基博客 wiki!
