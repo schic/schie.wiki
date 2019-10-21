@@ -1,6 +1,6 @@
 ## 背景
-## `目的`（http://www.baidu.com）
-##[目的](/目的)
+
+##[目的](https://github.com/schic/schie/wiki/%E7%9B%AE%E7%9A%84)
 ## 交换体现设计
 ## 系统可靠性设计
 ## 系统高性能设计
